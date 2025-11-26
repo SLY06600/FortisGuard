@@ -1,0 +1,50 @@
+## Ignore Visual Studio temporary files, build outputs, and sensitive files
+# User-specific files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+artifacts/
+publish/
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+.packages/
+project.assets.json
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+ehthumbs.db
+.DS_Store
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# Certificates and keys
+*.pfx
+*.p12
+
+# User secrets
+secrets.json
+
+# Environment files (should not be committed)
+.env
+
+# Sensitive signatures (do not commit real signatures)
+signatures.json
+
+# Optional: ignore local appsettings overrides
+appsettings.*.json
